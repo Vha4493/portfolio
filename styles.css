@@ -687,4 +687,185 @@ a {
     height: 28px;
     margin-left: .5rem;
   }
+  .page-hero {
+  background: var(--blue);
+  padding: 5.5rem 0 4.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.page-hero h1 {
+  max-width: 950px;
+}
+
+.page-lede {
+  max-width: 760px;
+  font: 1.35rem/1.45 var(--font-display);
+  color: var(--slate);
+  margin-top: 1.5rem;
+}
+
+.about-layout,
+.impact-grid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 5rem;
+  align-items: start;
+}
+
+.about-photo {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 10px 10px 0 var(--yellow);
+}
+
+.about-photo img {
+  display: block;
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.about-photo p {
+  padding: 1rem 1.25rem;
+  margin: 0;
+  font-size: .82rem;
+  font-weight: 700;
+  color: var(--slate);
+}
+
+.poster-frame {
+  height: min(75vh, 760px);
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.poster-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.access-note {
+  margin-top: 1rem;
+  color: var(--slate);
+}
+
+.access-note .card-link {
+  margin-left: .5rem;
+}
+
+.resource-list {
+  max-width: 900px;
+}
+
+.resource-list > a {
+  display: grid;
+  grid-template-columns: 55px 1fr 30px;
+  gap: 1rem;
+  align-items: center;
+  border-top: 1px solid var(--border);
+  padding: 1.5rem 0;
+}
+
+.resource-list > a:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
+.resource-list > a > span {
+  font: 700 1.2rem var(--font-display);
+  color: #C49B00;
+}
+
+.resource-list h3 {
+  margin-bottom: .25rem;
+}
+
+.resource-list p {
+  color: var(--slate);
+  margin: 0;
+}
+
+.resource-list b {
+  font-size: 1.4rem;
+  color: #C49B00;
+}
+
+.impact-feature {
+  background: var(--navy);
+  color: var(--white);
+  border-radius: 10px;
+  padding: 2.5rem;
+  border-top: 7px solid var(--yellow);
+}
+
+.impact-feature .card-kicker {
+  color: var(--yellow);
+}
+
+.impact-feature h2 {
+  font-size: 2.6rem;
+}
+
+.impact-feature p {
+  color: var(--selected);
+}
+
+.impact-feature strong {
+  display: block;
+  color: var(--yellow);
+  font: 700 1.3rem var(--font-display);
+  margin-top: 1.5rem;
+}
+
+.timeline-page {
+  max-width: 900px;
+}
+
+.timeline-page article {
+  border-left: 4px solid var(--yellow);
+  padding: 0 0 2.5rem 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.timeline-page article:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-page h2 {
+  font-size: 2.2rem;
+}
+
+.timeline-page p:last-child {
+  color: var(--slate);
+  font: 1.1rem var(--font-display);
+}
+
+@media (max-width: 850px) {
+  .about-layout,
+  .impact-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .about-photo img {
+    height: 330px;
+  }
+
+  .poster-frame {
+    height: 65vh;
+  }
+
+  .resource-list > a {
+    grid-template-columns: 40px 1fr 20px;
+  }
+
+  .page-lede {
+    font-size: 1.15rem;
+  }
+}
 }
