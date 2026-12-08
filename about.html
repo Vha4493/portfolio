@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Victoria Ha, a computer science student and interdisciplinary researcher.">
+  <title>About Victoria Ha | ePortfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="wordmark" href="index.html">VICTORIA HA <span></span></a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-menu">
+        Menu
+      </button>
+
+      <div class="nav-links" id="site-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="cv.html">CV</a>
+        <a href="impact.html">Impact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">About Victoria Ha</p>
+        <div class="gold-rule"></div>
+
+        <h1>
+          Curious about systems, people, and what technology makes possible.
+        </h1>
+
+        <p class="page-lede">
+          I am a computer science student and emerging researcher interested in how software, data, and careful measurement can help us understand human performance, health, and biological systems.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container about-layout">
+        <div class="about-photo">
+          <img
+            src="assets/IMG_3201.jpg"
+            alt="Victoria Ha standing beside her research poster at Southwest ACSM"
+          >
+
+          <p>
+            Research presentation · Southwest ACSM · October 23, 2026
+          </p>
+        </div>
+
+        <div class="body-copy">
+          <p>
+            I study computer science with a concentration in software development at California State University, Monterey Bay, where I expect to graduate in Fall 2027. My academic path has been shaped by a desire to understand both how technical systems work and how they affect the people who use them.
+          </p>
+
+          <p>
+            As a researcher in the Kinesiology Department, I have worked on software and human-subjects research involving cognition, reaction performance, and dexterity in gamers. I served as the first-listed poster author and sole presenter for a study comparing traditional shooter and hero shooter players.
+          </p>
+
+          <p>
+            Outside of research, I work as a teaching assistant for Introduction to Database Systems and support students as a gaming lounge attendant. These roles have strengthened my ability to explain technical ideas, troubleshoot under pressure, and make systems more accessible to others.
+          </p>
+
+          <p>
+            My future interests include software development, data, biotechnology, bioinformatics, and other fields where computing can contribute to questions about health and human performance.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-blue">
+      <div class="container">
+        <div class="section-intro compact">
+          <p class="eyebrow">What I bring</p>
+          <h2>A developing scholar with technical range.</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="project-card">
+            <div class="project-icon">01</div>
+            <h3>Research</h3>
+            <p>
+              Human-subjects research, participant assessment, data collection, poster development, and public presentation.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-icon">02</div>
+            <h3>Software</h3>
+            <p>
+              Python, Java, Kotlin, SQL, Flask, REST APIs, relational databases, authentication, and GitHub collaboration.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-icon">03</div>
+            <h3>Communication</h3>
+            <p>
+              Teaching, tutoring, technical support, event coordination, and translating complex information for different audiences.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© 2026 Victoria Ha</span>
+      <span>About</span>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const menu = document.querySelector('.nav-links');
+
+    toggle.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>
