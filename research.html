@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Victoria Ha's abstracts, research poster, and presentation experience.">
+  <title>Research & Presentations | Victoria Ha</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="wordmark" href="index.html">VICTORIA HA <span></span></a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-menu">
+        Menu
+      </button>
+
+      <div class="nav-links" id="site-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="cv.html">CV</a>
+        <a href="impact.html">Impact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Abstracts · Posters · Presentations</p>
+        <div class="gold-rule"></div>
+
+        <h1>
+          Research that connects computing, kinesiology, and human performance.
+        </h1>
+
+        <p class="page-lede">
+          This page presents my current research artifact for viewers who may be unfamiliar with the study or its methods.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">Featured study</p>
+
+          <h2>
+            A Cross-sectional Comparison Between Shooter Game Subgenres on Cognitive and Dexterity-based Outcomes
+          </h2>
+
+          <p>
+            Southwest ACSM · October 23, 2026 · Undergraduate research · First-listed poster author and sole presenter
+          </p>
+        </div>
+
+        <div class="research-layout">
+          <article class="research-feature">
+            <p class="card-kicker">Plain-language overview</p>
+
+            <p>
+              This study examined whether college-aged players of traditional shooter games and hero shooters differed in cognitive performance or manual dexterity. Twenty-eight casual gamers completed reaction-time, Go/No-Go, Posner Cueing, and Purdue Pegboard assessments.
+            </p>
+
+            <p>
+              The cognitive measures did not show statistically significant differences between the two groups. Traditional shooter players did, however, demonstrate higher right-handed dexterity scores. The findings suggest that game-specific demands may relate to particular forms of manual performance, while also showing the need for larger and more targeted future studies.
+            </p>
+
+            <div class="artifact-meta">
+              <span>28 participants</span>
+              <span>Cross-sectional study</span>
+            </div>
+
+            <a
+              class="card-link"
+              href="assets/VictoriaHa_SWACSM26_FPS.pdf"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Open full poster PDF ↗
+            </a>
+          </article>
+
+          <article class="research-note">
+            <p class="card-kicker">My contribution</p>
+
+            <p class="large-quote">
+              “Research is also communication.”
+            </p>
+
+            <p>
+              I contributed to the research workflow and software-supported data processes, wrote the abstract, developed data visualizations, and presented the poster as the first-listed author and sole presenter.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-blue">
+      <div class="container">
+        <div class="section-intro compact">
+          <p class="eyebrow">Poster preview</p>
+          <h2>View the research artifact.</h2>
+        </div>
+
+        <div class="poster-frame">
+          <iframe
+            src="assets/VictoriaHa_SWACSM26_FPS.pdf"
+            title="Research poster: Shooter Game Subgenres and Cognitive and Dexterity-based Outcomes"
+          ></iframe>
+        </div>
+
+        <p class="access-note">
+          If the embedded preview does not load in your browser,
+          <a class="card-link" href="assets/VictoriaHa_SWACSM26_FPS.pdf">
+            download the poster PDF
+          </a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© 2026 Victoria Ha</span>
+      <span>Research & Presentations</span>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const menu = document.querySelector('.nav-links');
+
+    toggle.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>
